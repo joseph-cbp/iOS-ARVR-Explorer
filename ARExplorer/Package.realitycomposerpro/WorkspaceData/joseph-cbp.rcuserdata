@@ -1,0 +1,42 @@
+{
+  "advancedEditorSelectedIdentifier" : "ProjectBrowser",
+  "openSceneRelativePaths" : [
+    "Scene.usda",
+    "Untitled Scene.usda"
+  ],
+  "recentIdentifiers" : {
+    "B6B23EE2-FA3D-4ACB-81C3-0C15766071C6" : [
+
+    ]
+  },
+  "sceneCameraHistory" : {
+    "B6B23EE2-FA3D-4ACB-81C3-0C15766071C6" : [
+      {
+        "date" : 790284718.442588,
+        "title" : "Untitled",
+        "transform" : [
+          0.8704084,
+          -8.588853e-09,
+          0.4923303,
+          0,
+          0.15770194,
+          0.9473103,
+          -0.27880695,
+          0,
+          -0.46638957,
+          0.32031745,
+          0.82454693,
+          0,
+          -1.157422,
+          0.7949199,
+          2.046248,
+          1
+        ]
+      }
+    ]
+  },
+  "sceneViewportBackgroundColors" : {
+
+  },
+  "selectedSceneRelativePath" : "Untitled Scene.usda"
+}
