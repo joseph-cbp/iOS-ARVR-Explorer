@@ -12,13 +12,13 @@ class ARViewModel: ObservableObject {
     @Published var selectedEntity: Entity? = nil
     
     private(set) var arView: ARView?
-    private(set) var inputHandler: InputHandler?
+    private(set) var sceneManager: SceneManager?
     
     func setup(arView: ARView) {
         self.arView = arView
-        self.inputHandler = InputHandler(arView: arView)
+        self.sceneManager = SceneManager(arView: arView)
         Task{
-            await inputHandler?.setupScene()
+            await sceneManager?.setupScene()
         }
     }
 }
