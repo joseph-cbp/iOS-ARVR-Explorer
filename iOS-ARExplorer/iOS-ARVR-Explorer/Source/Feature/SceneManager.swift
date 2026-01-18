@@ -24,7 +24,7 @@ class SceneManager {
     }
     
     func loadAssets() async {
-        guard let scene = await ARExplorer.entity(named: "Cube") else { return }
+        guard let scene = await ARExplorer.entity(named: "Scene") else { return }
         self.rootScene = scene
         anchor?.addChild(scene)
     }
