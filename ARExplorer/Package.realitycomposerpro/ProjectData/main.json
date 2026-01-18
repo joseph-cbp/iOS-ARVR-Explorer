@@ -1,11 +1,15 @@
 {
   "pathsToIds" : {
     "\/ARExplorer\/Sources\/ARExplorer\/ARExplorer.rkassets\/Scene.usda" : "8FD7ABCB-76B1-4FF9-8298-E2D98B767505",
-    "\/ARExplorer\/Sources\/ARExplorer\/ARExplorer.rkassets\/Untitled%20Scene.usda" : "B6B23EE2-FA3D-4ACB-81C3-0C15766071C6"
+    "\/ARExplorer\/Sources\/ARExplorer\/ARExplorer.rkassets\/Untitled%20Scene.usda" : "B6B23EE2-FA3D-4ACB-81C3-0C15766071C6",
+    "ARExplorer\/Sources\/ARExplorer\/ARExplorer.rkassets\/Cube.usda" : "421B8194-E2E3-4463-83C4-E126C95B7976",
+    "ARExplorer\/Sources\/ARExplorer\/ARExplorer.rkassets\/Scene.usda" : "A328D136-2029-46E6-A7C1-394F80049600"
   },
   "projectID" : 3425811269115012983,
   "uuidToIntID" : {
+    "421B8194-E2E3-4463-83C4-E126C95B7976" : 212167222568760953,
     "8FD7ABCB-76B1-4FF9-8298-E2D98B767505" : -2014960086815138595,
+    "A328D136-2029-46E6-A7C1-394F80049600" : 5661771514288010819,
     "B6B23EE2-FA3D-4ACB-81C3-0C15766071C6" : 7159984947453283729
   }
 }
