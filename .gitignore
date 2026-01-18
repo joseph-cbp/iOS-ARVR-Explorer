@@ -1,32 +1,170 @@
+# ====================================
+# Reality Composer Pro
+# ====================================
+
+# User-specific data (NUNCA commitar)
+**/*.rcuserdata
+**/Package.realitycomposerpro/**/rcuserdata
+**/WorkspaceData/*.rcuserdata
+
+# Plugin data (NÃO commitar)
+**/Package.realitycomposerpro/PluginData/
+
+# Temporary files (NÃO commitar)
+**/Package.realitycomposerpro/Temp/
+**/RCTmpAssets/
+
+# Reality Composer Pro cache
+**/.rcproject/
+
+# ====================================
 # Xcode
+# ====================================
+
+# User-specific files
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+
+# Project files (keep only project.pbxproj and xcshareddata)
 *.xcodeproj/*
 !*.xcodeproj/project.pbxproj
 !*.xcodeproj/xcshareddata/
+!*.xcodeproj/*.xcworkspace/contents.xcworkspacedata
+
+# Workspace files
+*.xcworkspace/*
 !*.xcworkspace/contents.xcworkspacedata
-xcuserdata/
-*.moved-aside
+!*.xcworkspace/xcshareddata/
+
+# Build products
+build/
 DerivedData/
-*.hmap
+*.built
+*.o
+*.obj
+
+# Archives
+*.xcarchive
 *.ipa
-*.dSYM.zip
 *.dSYM
-
-# Swift Package Manager
-.build/
-.swiftpm/
-*.xcworkspace
-
-# RealityKit / Reality Composer Pro
-**/*.rcuserdata           # ⚠️ IMPORTANTE: Dados de usuário do RCP
-**/*.rcproject/xcuserdata/
-**/RCTmpAssets/
-**/.rcproject/
-
-# macOS
-.DS_Store
-*.swp
-*~.nib
+*.dSYM.zip
 
 # Playgrounds
 timeline.xctimeline
 playground.xcworkspace
+
+# Debugging
+*.hmap
+*.ief
+*.moved-aside
+
+# CocoaPods (se você usar)
+Pods/
+*.podspec
+Podfile.lock
+
+# Carthage (se você usar)
+Carthage/Build/
+Carthage/Checkouts/
+
+# ====================================
+# Swift Package Manager
+# ====================================
+
+.build/
+.swiftpm/
+Package.resolved
+*.xcworkspace
+
+# SPM Build artifacts
+.swiftpm/xcode/package.xcworkspace/
+
+# ====================================
+# Swift
+# ====================================
+
+# Compiled files
+*.swiftmodule
+*.swiftdoc
+*.swiftinterface
+
+# Generated files
+*.generated.swift
+
+# ====================================
+# macOS
+# ====================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ====================================
+# IDEs
+# ====================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# AppCode
+.idea/
+
+# ====================================
+# Fastlane (se você usar CI/CD)
+# ====================================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+fastlane/.env
+
+# ====================================
+# Other
+# ====================================
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+*.tmp
+
+# Log files
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# API Keys (NUNCA commitar)
+Secrets.plist
+APIKeys.plist
+GoogleService-Info.plist
+
+# Testing
+coverage/
+*.gcda
+*.gcno
+*.profdata
