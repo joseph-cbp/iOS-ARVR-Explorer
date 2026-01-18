@@ -1,26 +1,32 @@
 # Xcode
-build/
-*.pbxuser
-!default.pbxuser
-*.mode1v3
-!default.mode1v3
-*.mode2v3
-!default.mode2v3
-*.perspectivev3
-!default.perspectivev3
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
 xcuserdata/
-*.xccheckout
 *.moved-aside
 DerivedData/
 *.hmap
 *.ipa
-*.xcuserstate
+*.dSYM.zip
+*.dSYM
 
 # Swift Package Manager
 .build/
+.swiftpm/
+*.xcworkspace
+
+# RealityKit / Reality Composer Pro
+**/*.rcuserdata           # ⚠️ IMPORTANTE: Dados de usuário do RCP
+**/*.rcproject/xcuserdata/
+**/RCTmpAssets/
+**/.rcproject/
 
 # macOS
 .DS_Store
+*.swp
+*~.nib
 
-# Reality Composer Pro (Arquivos temporários ou de build)
-*.usdc # Opcional: dependendo se você quer versionar cache
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
